@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('https://fonts.googleapis.com/css2?family=DynaPuff:wght@400..700&family=Luckiest+Guy&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap');
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+@layer components {
+.con{
+    @apply after:content-[""] after:absolute after:h-[101%] after:w-[101%] 
+           after:z-[-1] after:top-[50%] after:left-[50%] 
+           after:-translate-x-[50%] after:-translate-y-[50%] 
+           after:rounded-[inherit] 
+           after:animate-[spin_3s_linear_infinite] ;
+
+    /* Optional glow effect */
+    @apply before:content-[""] before:absolute before:h-[101%] before:w-[101%] 
+           before:z-[-2] before:top-[50%] before:left-[50%] 
+           before:-translate-x-[50%] before:-translate-y-[50%] 
+           before:rounded-[inherit] 
+           before:animate-[spin_3s_linear_infinite] before:blur-[1.1rem];
+}
+}
+
+ .con::after,
+  .con::before {
+    background: conic-gradient(
+      from var(--angle),
+      rgb(216,16,16),
+      rgb(100,100,255),
+      rgb(108,255,108),
+      rgb(255,255,101),
+      rgb(227,24,193),
+      rgb(216,16,16)
+    );
+  }
+
+@keyframes spin {
+  from {
+    --angle: 0deg;
+  }
+  to {
+    --angle: 360deg;
+  }
+}
+::-webkit-scrollbar {
+  background:none;
+  width: 6px;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #5b5b5b;
+  border-radius: 6px;
+}
+body {
+  font-family: "Luckiest Guy", cursive;
+  font-weight: 400;
+  font-style: normal;
+  box-sizing: border-box;
+}
