@@ -59,8 +59,8 @@ function App() {
 
   return (
     <>
-      <div className="con flex flex-col w-[90%] md:w-[40vw] h-96 md:h-[80vh] rounded-3xl bg-gray-700 items-center relative p-3 m-auto">
-        <div className="title flex h-[20%] w-full text-white items-center justify-center font-bold lg:text-6xl md:text-4xl text-3xl">
+      <div className="con flex flex-col w-80 md:w-[40vw] h-96 md:h-[80vh] rounded-3xl bg-gray-700 items-center relative p-3 m-auto">
+        <div className="title flex h-[20%] w-full text-white items-center justify-center font-bold lg:text-5xl md:text-3xl text-2xl">
           <h1>TO-DO-LIST</h1>
         </div>
         <hr className="border-t-2 border-slate-500 w-full" />
@@ -69,12 +69,12 @@ function App() {
             onChange={handleChange}
             value={todo}
             type="text"
-            className="w-[80%]  px-3 py-2 rounded-full"
+            className="w-[80%]  px-3 md:py-2  py-1 rounded-full"
             placeholder="Enter Task..."
           />
           <button
             onClick={handleSave}
-            className=" w-[20%] md:px-3 px-1 py-1 bg-slate-300 text-black rounded-full hover:scale-105 hover:transition-all hover:duration-500"
+            className=" w-[20%] md:px-3 py-1 bg-slate-300 text-black rounded-full hover:scale-105 hover:transition-all hover:duration-500"
           >
             Save
           </button>
